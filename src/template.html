@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <form>
+        <input type="text" placeholder="location" name="location">
+        <button action="submit">Submit</button>
+        <p id="locationError"></p>
+    </form>
+    <div id = "forecast" class="forecast hidden">
+        <div class="currentConditions">
+            <img id="currentConditionsIcon">
+            <div id="currentConditionsDetails"></div>
+        </div>
+        <div id="todayForecast">
+            <div id="todayForecastContent"></div>
+        </div>
+        <div id="twoWeekForecast"></div>
+    </div>
+</body>
+</html>

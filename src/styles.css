@@ -1,0 +1,83 @@
+
+body {
+    height: 100vh;
+    margin:0;
+    overflow:hidden;
+    backdrop-filter:blur(4px);
+    background-size: cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+.forecast.hidden {
+    display:none;
+}
+.forecast {
+    height:100%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}   
+.currentConditions {
+    border: 2px solid black;
+    border-radius: 10px;
+    display:flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 1rem;
+    width: 20%;
+    align-items: center;
+    overflow-y:scroll;
+    background-color: white;
+}
+
+img#currentConditionsIcon {
+    width:30%;
+}
+
+#todayForecast {
+    width:80%;
+    padding: 3px;
+}
+
+#todayForecastContent {
+    display:flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width:thin;
+    gap:5px;
+}
+
+#todayForecastContent div {
+    border:2px solid black;
+    border-radius: 10px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    white-space: nowrap;
+    padding:10px;
+    background-color: white;
+}
+
+#twoWeekForecast {
+    display:flex;
+    gap:20px;
+    flex-wrap: wrap;
+    width: 80%;
+    justify-content: center;
+    overflow-y:scroll;
+}
+
+
+.twoWeekForecastCard {
+    border: 2px solid black;
+    border-radius: 10px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding:10px;
+    background-color: white;
+}
+
+p {
+    margin: 8px;
+}
